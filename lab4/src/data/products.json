@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Платье из вискозы",
+    "category": "Платья",
+    "price": 18990,
+    "color": "Черный",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Шерстяное пальто",
+    "category": "Верхняя одежда",
+    "price": 45990,
+    "color": "Бежевый",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Брюки прямого кроя",
+    "category": "Брюки",
+    "price": 21990,
+    "color": "Серый",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Кашемировый свитер",
+    "category": "Свитеры",
+    "price": 32990,
+    "color": "Молочный",
+    "inStock": false
+  },
+  {
+    "id": 5,
+    "name": "Кожаная сумка",
+    "category": "Сумки",
+    "price": 25990,
+    "color": "Черный",
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "Хлопковая рубашка",
+    "category": "Рубашки",
+    "price": 12990,
+    "color": "Белый",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Юбка миди",
+    "category": "Юбки",
+    "price": 16990,
+    "color": "Коричневый",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Трикотажный кардиган",
+    "category": "Свитеры",
+    "price": 23990,
+    "color": "Серый",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Джинсы прямого кроя",
+    "category": "Джинсы",
+    "price": 19990,
+    "color": "Синий",
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "Кожаный ремень",
+    "category": "Аксессуары",
+    "price": 8990,
+    "color": "Коричневый",
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "name": "Льняное платье",
+    "category": "Платья",
+    "price": 22990,
+    "color": "Белый",
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "name": "Пальто оверсайз",
+    "category": "Верхняя одежда",
+    "price": 49990,
+    "color": "Серый",
+    "inStock": false
+  },
+  {
+    "id": 13,
+    "name": "Сумка через плечо",
+    "category": "Сумки",
+    "price": 18990,
+    "color": "Бежевый",
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "name": "Широкие брюки",
+    "category": "Брюки",
+    "price": 17990,
+    "color": "Черный",
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "name": "Шелковая блуза",
+    "category": "Блузы",
+    "price": 21990,
+    "color": "Розовый",
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "name": "Вязаный шарф",
+    "category": "Аксессуары",
+    "price": 7990,
+    "color": "Зеленый",
+    "inStock": true
+  }
+]
